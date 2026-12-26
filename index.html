@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html data-version="4dbab0a938" lang="es" data-modo="internet">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https://cdn.nba.com https://a.espncdn.com; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Parquet</title>
+  <meta name="theme-color" content="#6b401b">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Parquet">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="manifest" href="app.webmanifest">
+  <link rel="icon" href="icono-192.png">
+  <link rel="apple-touch-icon" href="icono-180.png">
+  <link rel="stylesheet" href="estilos.css?v=4dbab0a938">
+</head>
+<body>
+  <header class="barra">
+    <a class="marca" href="#/partidos">Parquet</a>
+    <nav class="nav" aria-label="Secciones">
+      <a href="#/partidos" data-nav="partidos">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M12 5v14M3 9.5h3v5H3M21 9.5h-3v5h3"/></svg>
+        Partidos</a>
+      <a href="#/tendencias" data-nav="tendencias">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20v-6M12 20V9M19 20V4"/></svg>
+        Tendencias</a>
+      <a href="#/combinadas" data-nav="combinadas">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7l2 2 3-4M4 17l2 2 3-4M13 7h7M13 17h7"/></svg>
+        Combinadas</a>
+    </nav>
+    <div class="buscador">
+      <input id="buscar" type="search" placeholder="Buscar jugador" aria-label="Buscar jugador" autocomplete="off">
+      <ul id="resultados" hidden></ul>
+    </div>
+    <button id="actualizar" class="boton" type="button">Actualizar</button>
+  </header>
+  <p id="aviso" class="aviso" role="status" hidden></p>
+  <main id="vista" tabindex="-1"><p class="vacio">Cargando datos…</p></main>
+  <footer class="pie">
+    <span id="fecha-datos"></span>
+    <span><span id="fuentes"></span> Las rachas pasadas no garantizan resultados. +18.</span>
+  </footer>
+  <script type="module" src="app.js?v=4dbab0a938"></script>
+</body>
+</html>
